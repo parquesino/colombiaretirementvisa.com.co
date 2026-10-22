@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <script id="pixel-chaty" async="true" src="https://cdn.chaty.app/pixel.js?id=lCpMyBqY"> </script>
+    <!-- Chaty removed: replaced by native WhatsApp float -->
     <script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/7c537ee898ae8548ee317410/script.js"></script>
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -211,6 +211,15 @@
         .google-btn { display: flex; align-items: center; justify-content: center; gap: 10px; background: #fff; color: #374151; border: 1px solid #d1d5db; padding: 0.75rem 1.5rem; margin: 2rem auto; width: fit-content; text-decoration: none; font-weight: 600; border-radius: 0.5rem; transition: transform 0.2s; box-shadow: 0 1px 2px 0 rgba(0,0,0,0.05); }
         .google-btn:hover { transform: scale(1.05); background-color: #F9FAFB; }
     </style>
+<style>
+.wa-float{position:fixed;right:1.25rem;bottom:1.25rem;z-index:60;display:flex;align-items:center;gap:.6rem;text-decoration:none;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .4s ease,transform .4s ease}
+.wa-float.show{opacity:1;transform:none;pointer-events:auto}
+.wa-float .wa-tip{background:#1e3a8a;color:#fff;font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:.82rem;padding:.55rem .9rem;border-radius:.6rem;white-space:nowrap;box-shadow:0 8px 20px -6px rgba(30,58,138,.4)}
+.wa-float .wa-btn{position:relative;width:60px;height:60px;border-radius:50%;background:#22C55E;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px -8px rgba(34,197,94,.65);flex-shrink:0}
+.wa-float .wa-btn::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #22C55E;animation:waPulse 2s ease-out infinite}
+@keyframes waPulse{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.55);opacity:0}}
+.wa-float .wa-btn svg{width:30px;height:30px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
 </head>
 <body class="bg-gray-100 text-gray-800 antialiased">
 
@@ -245,7 +254,7 @@
 
     <header class="section-fade-in">
         <div class="container">
-            <a href="https://share.google/C2CIZMJ1ttgd3ywJE" target="_blank" class="trust-badge-hero">
+            <a href="#reviews" class="trust-badge-hero">
                 ⭐ ⭐ ⭐ ⭐ ⭐ 5.0/5 Rating on Google Reviews
             </a>
             <h1>Secure Your Colombian Retirement Visa with Expert Legal Guidance</h1>
@@ -415,7 +424,7 @@
 
                 <div class="faq-item">
                     <h3>What are the exact government fees for this visa?</h3>
-                    <p>The Colombian government charges in two stages. First, a <strong>Study Fee of $56 USD</strong> must be paid when submitting the application. Once the visa is approved, you must pay an <strong>Issuance Fee of $279 USD (visa M)</strong>. Additionally, once in Colombia, the Foreigner ID Card (Cédula de Extranjería) costs <strong>$294,000 COP</strong>. These fees are paid separately to the State under Essential and Protected.</p>
+                    <p>The Colombian government charges in two stages. First, a <strong>Study Fee of $56 USD</strong> must be paid when submitting the application. Once the visa is approved, you must pay an <strong>Issuance Fee of $279 USD (visa M)</strong>. Additionally, once in Colombia, the Foreigner ID Card (Cédula de Extranjería) costs <strong>$294.000 COP</strong>. These fees are always paid separately to the State.</p>
                 </div>
 
                 <div class="faq-item">
@@ -491,10 +500,10 @@
                 </div>
                 
                 <div style="display: flex; justify-content: center; margin-top: 2rem;">
-                    <a href="https://share.google/C2CIZMJ1ttgd3ywJE" target="_blank" class="google-btn">
+                    <span class="google-btn">
                         <img src="google-icon.png" width="20" alt="Google">
                         View 50+ Google Reviews
-                    </a>
+                    </span>
                 </div>
             </div>
         </section>
@@ -526,35 +535,21 @@
         <section class="pricing-section">
             <div class="container">
                 <h2 class="section-title">Transparent Pricing: No Hidden Fees</h2>
-                <p class="section-sub" style="text-align: center; color: #4B5563; max-width: 700px; margin: 0 auto;">One number per plan, confirmed on your $80 consultation — credited in full when you hire. Government fees always separate, except in Turnkey, where everything is included.</p>
+                <p class="section-sub" style="text-align: center; color: #4B5563; max-width: 700px; margin: 0 auto;">One fixed price confirmed on your $80 consultation — credited in full when you hire. Government fees always separate.</p>
                 <div class="plans-intro">
-                    <div class="plan-card">
-                        <div class="plan-name">Essential</div>
-                        <div class="plan-price">$350</div>
-                        <div class="plan-per">USD / Single Payment</div>
-                        <div class="plan-slogan">Exactly what's needed for solid cases with time to spare.</div>
-                        <div class="plan-best"><strong>Best for:</strong> a solid pensioner case, no surprises in sight, no urgency (45+ days, no overstay).</div>
-                    </div>
-                    <div class="plan-card hot">
-                        <div class="plan-name">Protected</div>
-                        <div class="plan-price">$540</div>
-                        <div class="plan-per">USD / Single Payment</div>
-                        <div class="plan-slogan">Coverage against surprises, no unnecessary costs.</div>
-                        <div class="plan-best"><strong>Best for:</strong> a case that could bring a requirement or inadmission, or any urgency (under 45 days, overstay).</div>
-                    </div>
-                    <div class="plan-card">
-                        <div class="plan-name">Turnkey</div>
-                        <div class="plan-price">$2,900</div>
-                        <div class="plan-per">USD flat · 50% on signing, 50% on filing</div>
-                        <div class="plan-slogan">Full management until your document is delivered.</div>
-                        <div class="plan-best"><strong>Best for:</strong> zero availability for payments, certificates, appointments or errands — we handle it all, government fees included.</div>
+                    <div class="plan-card hot" style="grid-column:1/-1; width:100%; max-width:640px; margin:0 auto; justify-self:center;">
+                        <div class="plan-name">Pensioner Visa</div>
+                        <div class="plan-price">$540 <small>USD</small></div>
+                        <div class="plan-per">USD / Single Payment / Fixed legal fees</div>
+                        <div class="plan-slogan">Always with a senior lawyer, from start to finish.</div>
+                        <div class="plan-best"><strong>Our promise:</strong> if Cancillería inadmits your application, we re-file it with no legal fees, as many times as needed until approval. Each new $56 USD government study fee is paid to the State. Final rejections not covered.</div>
                     </div>
                 </div>
                 <div style="text-align: center; margin: 2.5rem auto 0; max-width: 640px;">
-                    <p style="color: #1E3A8A; font-size: 1.25rem; font-weight: 800; margin-bottom: 0.5rem;">Not sure which plan fits your case?</p>
-                    <p style="color: #4B5563; font-size: 1rem; margin-bottom: 1.5rem;">Book a 1-on-1 consultation and Camila will help you choose the right plan for your profile — before you pay a single dollar more.</p>
+                    <p style="color: #1E3A8A; font-size: 1.25rem; font-weight: 800; margin-bottom: 0.5rem;">Start with an $80 consultation.</p>
+                    <p style="color: #4B5563; font-size: 1rem; margin-bottom: 1.5rem;">Book a 1-on-1 consultation and Camila will validate your pension case and confirm your fixed price in writing — before you pay a single dollar more.</p>
                     <a href="https://calendar.app.google/pt5Dy9kzpkR29tpP7" target="_blank" class="btn cta-consultation" style="max-width: 460px; margin-left: auto; margin-right: auto;">Book Your $80 Consultation</a>
-                    <p style="font-size: 0.85rem; color: #6B7280; margin-top: 0.75rem;">Credited in full when you hire any plan.</p>
+                    <p style="font-size: 0.85rem; color: #6B7280; margin-top: 0.75rem;">The $80 is fully discounted when you hire.</p>
                 </div>
 
                 <div style="overflow-x: auto; border: 1px solid #E5E7EB; border-radius: 1rem; background: #fff; margin-top: 2rem;">
@@ -562,30 +557,24 @@
                 <table style="width: 100%; min-width: 720px; table-layout: fixed; border-collapse: collapse; font-size: 0.82rem;">
                     <thead>
                         <tr style="background: #1e3a8a; color: #fff;">
-                            <th style="text-align: left; padding: 12px 14px; width: 40%;">Pensioner service</th>
-                            <th style="padding: 12px 10px; width: 20%;">Essential<br>$350</th>
-                            <th style="padding: 12px 10px; width: 20%; background: #f59e0b;">Protected<br>$540 ★</th>
-                            <th style="padding: 12px 10px; width: 20%;">Turnkey<br>$2,900</th>
+                            <th style="text-align: left; padding: 12px 14px; width: 60%;">Pensioner service</th>
+                            <th style="padding: 12px 10px; width: 40%;">Fixed price</th>
                         </tr>
                     </thead>
                     <tbody>
-                        <tr><td style="padding: 9px 14px;">Strategy consultation ($80, credited on hire)</td><td align="center">✓</td><td align="center" style="background: #EFF6FF;">✓</td><td align="center">✓</td></tr>
-                        <tr style="background: #F9FAFB;"><td style="padding: 9px 14px;">Document Review & Building</td><td align="center">✓</td><td align="center" style="background: #EFF6FF;">✓</td><td align="center">✓</td></tr>
-                        <tr><td style="padding: 9px 14px;">Legal guidance until file complete</td><td align="center">✓</td><td align="center" style="background: #EFF6FF;">✓</td><td align="center">✓</td></tr>
-                        <tr style="background: #F9FAFB;"><td style="padding: 9px 14px;">Final file prep, SITAC filing, daily tracking</td><td align="center">✓</td><td align="center" style="background: #EFF6FF;">✓</td><td align="center">✓</td></tr>
-                        <tr><td style="padding: 9px 14px;">Official Spanish translations (per page)</td><td align="center"><b>$20</b></td><td align="center" style="background: #EFF6FF;"><small>Up to 2 pages included</small></td><td align="center"><small>All included</small></td></tr>
-                        <tr style="background: #F9FAFB;"><td style="padding: 9px 14px;">Cancillería requirements + response</td><td align="center"><b>$80</b> each</td><td align="center" style="background: #EFF6FF;"><small>Up to 2 included</small></td><td align="center"><small>All included</small></td></tr>
-                        <tr><td style="padding: 9px 14px;">Inadmission & re-application</td><td align="center"><b>$80</b></td><td align="center" style="background: #EFF6FF;"><small>1 included, no legal fees</small></td><td align="center"><small>All needed</small></td></tr>
-                        <tr style="background: #F9FAFB;"><td style="padding: 9px 14px;">Criminal records procurement (US/CA)</td><td align="center"><b>$150</b></td><td align="center" style="background: #EFF6FF;"><b>$150</b></td><td align="center">✓</td></tr>
-                        <tr><td style="padding: 9px 14px;">Records apostille (US/CA, each)</td><td align="center"><b>$140</b></td><td align="center" style="background: #EFF6FF;"><b>$140</b></td><td align="center">✓</td></tr>
-                        <tr style="background: #F9FAFB;"><td style="padding: 9px 14px;">State/provincial apostilles (US/CA, each)</td><td align="center"><b>$160</b></td><td align="center" style="background: #EFF6FF;"><b>$160</b></td><td align="center">✓</td></tr>
-                        <tr><td style="padding: 9px 14px;">Police fingerprinting in Colombia (FBI/RCMP)</td><td align="center"><b>$320</b></td><td align="center" style="background: #EFF6FF;"><b>$320</b></td><td align="center">✓</td></tr>
-                        <tr style="background: #F9FAFB;"><td style="padding: 9px 14px;">Visa registration in Migración Colombia</td><td align="center">✓</td><td align="center" style="background: #EFF6FF;">✓</td><td align="center">✓</td></tr>
-                        <tr><td style="padding: 9px 14px;">Cédula de Extranjería appointment</td><td align="center"><b>$60</b></td><td align="center" style="background: #EFF6FF;"><small>Up to 2x included</small></td><td align="center"><small>All needed</small></td></tr>
-                        <tr style="background: #F9FAFB;"><td style="padding: 9px 14px;">Cédula pickup with POA</td><td align="center"><b>$95</b></td><td align="center" style="background: #EFF6FF;"><b>$95</b></td><td align="center">✓</td></tr>
-                        <tr><td style="padding: 9px 14px;">Beneficiary visa legal fee</td><td align="center"><b>$350</b></td><td align="center" style="background: #EFF6FF;"><b>$200</b></td><td align="center"><b>$100</b></td></tr>
-                        <tr style="background: #F9FAFB;"><td style="padding: 9px 14px;">Government fees (Study $56 USD + Issuance M $279 USD + Cédula $294,000 COP)</td><td align="center"><small>Separate</small></td><td align="center" style="background: #EFF6FF;"><small>Separate</small></td><td align="center"><small>Included</small></td></tr>
-                        <tr style="background: #1e3a8a; color: #fff;"><td style="padding: 11px 14px;"><b>Price</b></td><td align="center"><b>$350</b></td><td align="center" style="background: #b45309;"><b>$540 ★</b></td><td align="center"><b>$2,900</b></td></tr>
+                        <tr><td style="padding: 9px 14px;">Strategy consultation ($80, credited on hire)</td><td align="center"><b>$80</b> · credited on hire</td></tr>
+                        <tr style="background: #F9FAFB;"><td style="padding: 9px 14px;">Document Review & Building</td><td align="center">Included</td></tr>
+                        <tr><td style="padding: 9px 14px;">Legal guidance until file complete</td><td align="center">Included</td></tr>
+                        <tr style="background: #F9FAFB;"><td style="padding: 9px 14px;">Final file prep, SITAC filing, daily tracking</td><td align="center">Included</td></tr>
+                        <tr><td style="padding: 9px 14px;">Official Spanish translations (per page)</td><td align="center"><b>$20</b> per page</td></tr>
+                        <tr style="background: #F9FAFB;"><td style="padding: 9px 14px;">Cancillería requirements + response</td><td align="center">All included</td></tr>
+                        <tr><td style="padding: 9px 14px;">Inadmission & re-application</td><td align="center">Included with no legal fees, until approval</td></tr>
+                        <tr style="background: #F9FAFB;"><td style="padding: 9px 14px;">Visa registration in Migración Colombia</td><td align="center">Included</td></tr>
+                        <tr><td style="padding: 9px 14px;">Cédula de Extranjería appointment</td><td align="center">All included</td></tr>
+                        <tr style="background: #F9FAFB;"><td style="padding: 9px 14px;">Cédula pickup with POA</td><td align="center"><b>$95</b></td></tr>
+                        <tr><td style="padding: 9px 14px;">Beneficiary visa legal fee</td><td align="center"><b>$300</b></td></tr>
+                        <tr style="background: #F9FAFB;"><td style="padding: 9px 14px;">Government fees (Study $56 USD + Issuance M $279 USD + Cédula $294,000 COP)</td><td align="center">Separate</td></tr>
+                        <tr style="background: #1e3a8a; color: #fff;"><td style="padding: 11px 14px;"><b>Price</b></td><td align="center"><b>$540</b></td></tr>
                     </tbody>
                 </table>
                 </div>
@@ -597,14 +586,14 @@
                     <p style="font-weight: 700; margin-top: 1.25rem; margin-bottom: 0.5rem; color: #92400E; font-size: 0.95rem;">Universal Requirements (For all applicants):</p>
                     <ul>
                         <li><strong>Travel All-risk Assistance Insurance:</strong> Usually ranges between $450 and $600 USD per year, depending on your age and the coverage provided by the insurance company.</li>
-                        <li><strong>Official Spanish Translations:</strong> $20 USD per page with a plan ($25 without). Protected includes up to 2 pages.</li>
+                        <li><strong>Official Spanish Translations:</strong> $20 USD per page.</li>
                     </ul>
 
                     <p style="font-weight: 700; margin-top: 1.25rem; margin-bottom: 0.5rem; color: #92400E; font-size: 0.95rem;">Specific to US Citizens & Applying from Colombia:</p>
                     <ul>
-                        <li><strong>US criminal records procurement:</strong> Approx. $150 USD with a plan ($170 without).</li>
-                        <li><strong>Records apostille (US/CA):</strong> Approx. $140 USD per document ($160 without). State apostilles: approx. $160 each ($180 without).</li>
-                        <li><strong>Physical FBI Fingerprinting in Colombia:</strong> Approx. $320 USD with a plan ($360 without). Only required if you need to request the FBI background check while already physically in Colombia.</li>
+                        <li><strong>US criminal records procurement:</strong> Approx. $150 USD.</li>
+                        <li><strong>Records apostille (US/CA):</strong> Approx. $140 USD per document. State apostilles: approx. $160 each.</li>
+                        <li><strong>Physical FBI Fingerprinting in Colombia:</strong> Approx. $320 USD. Only required if you need to request the FBI background check while already physically in Colombia.</li>
                     </ul>
                 </div>
 
@@ -625,7 +614,7 @@
                         </div>
                         <div class="commitment-box">
                             <h3 style="color:#166534; font-size:1.25rem;">Our Commitment to Success</h3>
-                            <p style="color:#15803D; margin:0;">We only represent cases that meet legal requirements. If your visa is inadmitted, Essential does not include the re-application ($80 per re-filing), Protected includes 1 re-application at no extra legal cost, and Turnkey covers all re-applications including government fees — not even the $56 study fee. Under Essential and Protected you only cover each new $56 USD government study fee. Protected also covers up to 2 requirements and the cédula registration/appointment (up to 2x).</p>
+                            <p style="color:#15803D; margin:0;">We only represent cases that meet legal requirements. If your visa is inadmitted, we re-file it with no legal fees, as many times as needed until approval. Each new $56 USD government study fee is paid to the State. Final rejections not covered.</p>
                         </div>
                         <div>
                             <h3>Navigate the Bureaucracy with Ease</h3>
@@ -815,5 +804,7 @@
             }
         });
     </script>
+<a id="waFloat" class="wa-float" href="https://wa.me/573223395612?text=Hi%20Camila%2C%20I%20want%20the%20Pensioner%20Visa" target="_blank" rel="noopener" aria-label="WhatsApp"><span class="wa-tip">Questions? Message us</span><span class="wa-btn"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span></a>
+<script>(function(){var b=document.getElementById("waFloat");if(!b)return;var s=function(){b.classList.add("show")};setTimeout(s,4000);window.addEventListener("scroll",function(){if(window.scrollY>400)s();},{passive:true});})();</script>
 </body>
 </html>
